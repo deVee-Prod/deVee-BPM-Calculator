@@ -349,7 +349,7 @@ export default function BPMCalculator() {
             </div>
           ) : (
             /* ─────────────── ACTIVE BPM STUDIO ─────────────── */
-            <div className="relative z-10 flex flex-col flex-1 justify-between px-5 py-6 md:px-12 md:py-8 min-h-0 gap-3">
+            <div className="relative z-10 flex flex-col flex-1 justify-between px-5 pt-8 pb-10 md:px-12 md:pt-11 md:pb-16 min-h-0 gap-3">
               {/* Top Utility Bar */}
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2 min-w-0">
