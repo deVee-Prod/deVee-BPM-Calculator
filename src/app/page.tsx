@@ -33,7 +33,7 @@ export default function Page() {
         display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
         gap: '24px'
       }}>
-        <img src="/bpm-icon.png" alt="BPM Calculator" style={{ width: 72, height: 72, objectFit: 'contain' }} />
+        <img src="/bpm-icon-sm.webp" alt="BPM Calculator" width={72} height={72} decoding="async" style={{ width: 72, height: 72, objectFit: 'contain' }} />
         <h1 className="text-[10px] font-bold tracking-[0.5em] uppercase text-white/60">
           BPM Calculator
         </h1>
