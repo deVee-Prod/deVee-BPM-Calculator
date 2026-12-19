@@ -236,7 +236,7 @@ export default function BPMCalculator() {
 
   return (
     <div
-      className="relative z-10 min-h-[100dvh] bg-black text-[#f4f4f6] flex flex-col"
+      className="relative z-10 h-[100dvh] bg-black text-[#f4f4f6] flex flex-col overflow-hidden"
       dir="ltr"
     >
       <input
@@ -254,7 +254,7 @@ export default function BPMCalculator() {
 
       <section
         aria-label="BPM Calculator Studio"
-        className="h-[100dvh] min-h-[600px] w-full flex flex-col pt-[72px] px-3 pb-3 sm:px-5 sm:pb-5"
+        className="h-[100dvh] w-full flex flex-col pt-[72px] px-3 pb-3 sm:px-5 sm:pb-5"
       >
         <div
           onDragOver={(e) => {
@@ -507,59 +507,6 @@ export default function BPMCalculator() {
           )}
         </div>
       </section>
-
-      {/* Discreet Below-the-Fold SEO Strip */}
-      <footer className="w-full bg-black border-t border-white/[0.07] px-6 py-14 sm:px-10">
-        <div className="max-w-5xl mx-auto space-y-10">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="p-5 rounded-[6px] bg-[#060609] border border-white/[0.08]">
-              <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-pink-400/90 mb-2">
-                01 · Instant Tempo Detection
-              </div>
-              <h2 className="text-[15px] font-medium text-white mb-1.5">
-                Auto-BPM + Half/Double Time
-              </h2>
-              <p className="text-[12px] text-white/45 leading-relaxed">
-                Analyze full tracks or specific 30-second sections in seconds, switch cleanly between half-time and double-time, and verify with the built-in metronome.
-              </p>
-            </div>
-            <div className="p-5 rounded-[6px] bg-[#060609] border border-white/[0.08]">
-              <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-pink-400/90 mb-2">
-                02 · Producer Delay Chart
-              </div>
-              <h2 className="text-[15px] font-medium text-white mb-1.5">
-                Synced Milliseconds for DAWs
-              </h2>
-              <p className="text-[12px] text-white/45 leading-relaxed">
-                Auto-calculates exact 1/4, 1/8, 1/16, dotted, and triplet millisecond values for vocal delays, reverb pre-delay, and sidechain release times.
-              </p>
-            </div>
-            <div className="p-5 rounded-[6px] bg-[#060609] border border-white/[0.08]">
-              <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-pink-400/90 mb-2">
-                03 · Private In-Browser
-              </div>
-              <h2 className="text-[15px] font-medium text-white mb-1.5">
-                Zero Server Uploads
-              </h2>
-              <p className="text-[12px] text-white/45 leading-relaxed">
-                Audio analysis runs 100% locally via Web Audio API so unreleased beats and demos never leave your computer or phone.
-              </p>
-            </div>
-          </div>
-
-          <div className="pt-6 border-t border-white/[0.07] flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-white/35">
-            <span>BPM Calculator — Free Tempo, Tap BPM &amp; Delay Utility by deVee Studio</span>
-            <a
-              href="https://www.devee-music.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/50 hover:text-pink-400 transition-colors"
-            >
-              More Free Tools at devee-music.com →
-            </a>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
