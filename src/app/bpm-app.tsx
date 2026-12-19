@@ -281,40 +281,33 @@ export default function BPMCalculator() {
 
           {!isActive ? (
             /* ─────────────── UPLOAD / TAP HERO STATE ─────────────── */
-            <div className="relative z-10 flex-1 flex flex-col items-center justify-center text-center px-6 sm:px-10">
-              <div className="px-2.5 py-1 rounded-[4px] bg-[#040407]/80 border border-white/[0.11] text-[10px] sm:text-[11px] text-white/60 tracking-wide mb-5">
-                <span className="text-pink-400 mr-1.5">•</span>
-                Auto-BPM · Tap Tempo · DAW Delay Chart
-              </div>
+            <div className="relative z-10 flex-1 flex flex-col items-center justify-center text-center px-5 sm:px-10">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/bpm-icon-sm.webp"
+                alt="BPM Calculator"
+                width={48}
+                height={48}
+                decoding="async"
+                className="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover mb-4 select-none"
+              />
 
-              <h1 className="text-[32px] sm:text-[52px] md:text-[58px] font-medium tracking-[-0.035em] leading-[1.05] text-white max-w-[680px]">
-                <span className="hidden sm:inline">
-                  Exact Song BPM
-                  <br />
-                  in One{' '}
-                  <span className="font-editorial font-normal text-[58px] md:text-[66px] tracking-normal text-pink-50">
-                    Drop
-                  </span>
-                </span>
-                <span className="sm:hidden">
-                  Exact BPM in
-                  <br />
-                  One{' '}
-                  <span className="font-editorial font-normal text-[38px] tracking-normal text-pink-50">
-                    Drop
-                  </span>
+              <h1 className="text-[32px] sm:text-[50px] md:text-[56px] font-medium tracking-[-0.035em] leading-[1.06] text-white">
+                BPM{' '}
+                <span className="font-editorial font-normal text-[38px] sm:text-[56px] md:text-[64px] tracking-normal text-pink-50">
+                  Calculator
                 </span>
               </h1>
 
-              <p className="mt-3.5 text-[12px] sm:text-[14px] text-white/45 max-w-[440px] leading-relaxed">
-                Detect tempo automatically from any track, tap out beats live, and copy exact delay &amp; reverb ms times — instant in browser.
+              <p className="mt-2.5 text-[12px] sm:text-[14px] text-white/45 max-w-[290px] sm:max-w-[380px] leading-snug">
+                Auto-BPM, tap tempo &amp; delay ms.
               </p>
 
-              <div className="mt-7 flex items-center gap-2.5">
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5">
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
-                  className="px-6 py-2.5 rounded-[5px] bg-[#ec4899] hover:bg-[#f472b6] active:bg-[#db2777] text-white text-[13px] font-medium tracking-[-0.01em] transition-colors cursor-pointer"
+                  className="px-5 sm:px-6 py-2.5 rounded-[5px] bg-[#ec4899] hover:bg-[#f472b6] active:bg-[#db2777] text-white text-[13px] font-medium tracking-[-0.01em] transition-colors cursor-pointer"
                 >
                   Upload audio
                 </button>
@@ -332,10 +325,8 @@ export default function BPMCalculator() {
                 </button>
               </div>
 
-              <p className="mt-4 font-mono text-[10px] tracking-[0.14em] uppercase text-white/30">
-                {isDraggingFile
-                  ? 'Drop audio file to detect BPM'
-                  : 'MP3 · WAV · M4A · FLAC · OGG — or tap tempo'}
+              <p className="mt-3.5 font-mono text-[9.5px] sm:text-[10px] tracking-[0.12em] uppercase text-white/30">
+                {isDraggingFile ? 'Drop audio to open' : 'MP3 · WAV · M4A · FLAC'}
               </p>
 
               {errorMsg && (
@@ -419,34 +410,34 @@ export default function BPMCalculator() {
                   </div>
 
                   <div className="flex items-baseline gap-2.5">
-                    <span className="font-mono text-[64px] sm:text-[84px] font-semibold tracking-[-0.04em] leading-none text-white">
+                    <span className="font-mono text-[52px] sm:text-[84px] font-semibold tracking-[-0.04em] leading-none text-white">
                       {displayBpm}
                     </span>
-                    <span className="font-mono text-[16px] sm:text-[20px] text-pink-400 uppercase tracking-widest">
+                    <span className="font-mono text-[14px] sm:text-[20px] text-pink-400 uppercase tracking-widest">
                       BPM
                     </span>
                   </div>
 
                   {/* Half / Double / Tap Row */}
-                  <div className="mt-4 flex items-center gap-1.5">
+                  <div className="mt-4 flex flex-wrap items-center justify-center gap-1.5">
                     <button
                       type="button"
                       onClick={() => bpm && setBpm(Math.max(40, Math.round((bpm / 2) * 10) / 10))}
-                      className="px-3 py-1 rounded-[4px] bg-[#0b0b0f]/90 hover:bg-white/[0.09] border border-white/[0.1] font-mono text-[11px] text-white/75 cursor-pointer"
+                      className="px-2.5 sm:px-3 py-1 rounded-[4px] bg-[#0b0b0f]/90 hover:bg-white/[0.09] border border-white/[0.1] font-mono text-[10px] sm:text-[11px] text-white/75 cursor-pointer"
                     >
-                      ÷2 Half ({bpm ? (bpm / 2).toFixed(0) : '—'})
+                      ÷2 ({bpm ? (bpm / 2).toFixed(0) : '—'})
                     </button>
                     <button
                       type="button"
                       onClick={() => bpm && setBpm(Math.min(260, Math.round(bpm * 2 * 10) / 10))}
-                      className="px-3 py-1 rounded-[4px] bg-[#0b0b0f]/90 hover:bg-white/[0.09] border border-white/[0.1] font-mono text-[11px] text-white/75 cursor-pointer"
+                      className="px-2.5 sm:px-3 py-1 rounded-[4px] bg-[#0b0b0f]/90 hover:bg-white/[0.09] border border-white/[0.1] font-mono text-[10px] sm:text-[11px] text-white/75 cursor-pointer"
                     >
-                      ×2 Double ({bpm ? (bpm * 2).toFixed(0) : '—'})
+                      ×2 ({bpm ? (bpm * 2).toFixed(0) : '—'})
                     </button>
                     <button
                       type="button"
                       onClick={handleTap}
-                      className={`px-3 py-1 rounded-[4px] border font-mono text-[11px] transition-colors cursor-pointer ${
+                      className={`px-3 py-1 rounded-[4px] border font-mono text-[10px] sm:text-[11px] transition-colors cursor-pointer ${
                         tapFlash
                           ? 'bg-pink-500/30 border-pink-400 text-white'
                           : 'bg-pink-500/15 border-pink-400/35 text-pink-200 hover:bg-pink-500/25'
