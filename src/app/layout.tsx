@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import { DriftingGridBackground } from "./components/DriftingGridBackground";
 import { ToolHeader } from "./components/ToolHeader";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -111,7 +110,6 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <DriftingGridBackground />
         <div className="relative z-10 flex flex-col min-h-full">
           <ToolHeader />
           {children}
