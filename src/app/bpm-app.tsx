@@ -308,7 +308,7 @@ export default function BPMCalculator() {
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
-                  className="group px-5 sm:px-6 py-2.5 rounded-[5px] bg-gradient-to-b from-[#f472b6] to-[#db2777] hover:from-[#f9a8d4] hover:to-[#ec4899] border border-pink-200/35 text-white text-[13px] font-semibold tracking-[-0.01em] shadow-[inset_0_1px_0_rgba(255,255,255,0.34),0_2px_0_rgba(0,0,0,0.55),0_10px_22px_rgba(0,0,0,0.55)] hover:-translate-y-[1px] active:translate-y-[1px] active:shadow-[inset_0_1px_0_rgba(255,255,255,0.16)] transition-all duration-150 cursor-pointer flex items-center gap-2"
+                  className="group px-5 sm:px-6 py-2.5 rounded-[5px] bg-gradient-to-b from-[#f9a8d4] to-[#ec4899] hover:from-[#fbcfe8] hover:to-[#f472b6] border border-pink-100/45 text-black text-[13px] font-semibold tracking-[-0.01em] shadow-[inset_0_1px_0_rgba(255,255,255,0.48),0_2px_0_rgba(0,0,0,0.55),0_10px_22px_rgba(0,0,0,0.55)] hover:-translate-y-[1px] active:translate-y-[1px] active:shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] transition-all duration-150 cursor-pointer flex items-center gap-2"
                 >
                   <Upload className="w-4 h-4 stroke-[2.2] transition-transform duration-150 group-hover:-translate-y-[1px]" />
                   Upload audio
@@ -386,7 +386,7 @@ export default function BPMCalculator() {
                   <button
                     type="button"
                     onClick={() => bpm && copyValue('bpm', `${displayBpm} BPM`)}
-                    className="px-3 sm:px-4 py-1.5 rounded-[5px] bg-[#ec4899] hover:bg-[#f472b6] text-white text-[11px] sm:text-[12px] font-medium cursor-pointer flex items-center gap-1.5 whitespace-nowrap"
+                    className="px-3 sm:px-4 py-1.5 rounded-[5px] bg-[#f472b6] hover:bg-[#f9a8d4] text-black text-[11px] sm:text-[12px] font-semibold cursor-pointer flex items-center gap-1.5 whitespace-nowrap"
                   >
                     {copiedKey === 'bpm' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
                     {copiedKey === 'bpm' ? 'Copied' : 'Copy BPM'}
