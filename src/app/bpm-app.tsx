@@ -7,6 +7,7 @@ import {
   Hand,
   Loader2,
   RefreshCw,
+  Upload,
   Volume2,
   VolumeX,
 } from 'lucide-react';
@@ -307,17 +308,18 @@ export default function BPMCalculator() {
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
-                  className="px-5 sm:px-6 py-2.5 rounded-[5px] bg-[#ec4899] hover:bg-[#f472b6] active:bg-[#db2777] text-white text-[13px] font-medium tracking-[-0.01em] transition-colors cursor-pointer"
+                  className="group px-5 sm:px-6 py-2.5 rounded-[5px] bg-gradient-to-b from-[#f472b6] to-[#db2777] hover:from-[#f9a8d4] hover:to-[#ec4899] border border-pink-200/35 text-white text-[13px] font-semibold tracking-[-0.01em] shadow-[inset_0_1px_0_rgba(255,255,255,0.34),0_2px_0_rgba(0,0,0,0.55),0_10px_22px_rgba(0,0,0,0.55)] hover:-translate-y-[1px] active:translate-y-[1px] active:shadow-[inset_0_1px_0_rgba(255,255,255,0.16)] transition-all duration-150 cursor-pointer flex items-center gap-2"
                 >
+                  <Upload className="w-4 h-4 stroke-[2.2] transition-transform duration-150 group-hover:-translate-y-[1px]" />
                   Upload audio
                 </button>
                 <button
                   type="button"
                   onClick={handleTap}
-                  className={`px-4 py-2.5 rounded-[5px] border text-[13px] font-medium transition-colors cursor-pointer flex items-center gap-1.5 ${
+                  className={`px-4 py-2.5 rounded-[5px] border text-[13px] font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_2px_0_rgba(0,0,0,0.5)] hover:-translate-y-[1px] active:translate-y-[1px] transition-all duration-150 cursor-pointer flex items-center gap-1.5 ${
                     tapFlash
                       ? 'bg-pink-500/25 border-pink-400 text-pink-100'
-                      : 'bg-[#0b0b0f]/90 hover:bg-white/[0.08] border-white/[0.12] text-white/80'
+                      : 'bg-[#121218] hover:bg-[#1a1a22] border-white/[0.16] text-white/90'
                   }`}
                 >
                   <Hand className="w-3.5 h-3.5 text-pink-400" />
