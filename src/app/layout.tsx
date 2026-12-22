@@ -56,13 +56,14 @@ export const metadata: Metadata = {
     statusBarStyle: "black-translucent",
   },
   icons: [
-    { rel: "icon", url: "/favicon-v5.ico" },
+    { rel: "icon", url: "/favicon-32-v6.png", sizes: "32x32", type: "image/png" },
+    { rel: "icon", url: "/favicon-16-v6.png", sizes: "16x16", type: "image/png" },
+    { rel: "icon", url: "/favicon-v6.ico", sizes: "32x32" },
     { rel: "icon", url: "/favicon-48-v5.png", sizes: "48x48", type: "image/png" },
     { rel: "icon", url: "/favicon-96-v5.png", sizes: "96x96", type: "image/png" },
     { rel: "icon", url: "/favicon-144-v5.png", sizes: "144x144", type: "image/png" },
     { rel: "icon", url: "/favicon-192-v5.png", sizes: "192x192", type: "image/png" },
     { rel: "icon", url: "/favicon-512-v5.png", sizes: "512x512", type: "image/png" },
-    { rel: "icon", url: "/favicon-32-v5.png", sizes: "32x32", type: "image/png" },
     { rel: "apple-touch-icon", url: "/apple-touch-icon-v4.png", sizes: "180x180", type: "image/png" },
   ],
 };
