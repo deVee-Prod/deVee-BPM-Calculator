@@ -49,13 +49,19 @@ export const metadata: Metadata = {
     description: "Detect song BPM, tap tempo, and copy exact DAW delay/reverb ms times — 100% private in browser.",
     images: ["/twitter-image.png"],
   },
+  manifest: "/site.webmanifest",
+  appleWebApp: {
+    capable: true,
+    title: "BPM Calc",
+    statusBarStyle: "black-translucent",
+  },
   icons: [
     { rel: "icon", url: "/favicon-v2.ico" },
     { rel: "icon", url: "/favicon-48-v2.png", sizes: "48x48", type: "image/png" },
     { rel: "icon", url: "/favicon-32-v2.png", sizes: "32x32", type: "image/png" },
     { rel: "icon", url: "/favicon-192-v2.png", sizes: "192x192", type: "image/png" },
     { rel: "icon", url: "/favicon-512-v2.png", sizes: "512x512", type: "image/png" },
-    { rel: "apple-touch-icon", url: "/favicon-512-v2.png", sizes: "512x512", type: "image/png" },
+    { rel: "apple-touch-icon", url: "/apple-touch-icon-v3.png", sizes: "180x180", type: "image/png" },
   ],
 };
 
