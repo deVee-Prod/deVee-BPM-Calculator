@@ -285,7 +285,7 @@ export default function BPMCalculator() {
             <div className="relative z-10 flex-1 flex flex-col items-center justify-center text-center px-5 sm:px-10">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/bpm-icon-sm.webp"
+                src="/bpm-icon-sm-v4.webp"
                 alt="BPM Calculator"
                 width={48}
                 height={48}
