@@ -21,7 +21,7 @@ const SITE_URL = "https://bpm-calculator.devee-music.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "BPM Calculator — Online Song BPM Finder & Tap Tempo | deVee",
+  title: "BPM Calculator — Free Song BPM Finder & Tap Tempo",
   description:
     "Find the exact BPM of any MP3 or WAV song online for free. Includes Tap Tempo, live metronome click, half/double-time toggle, and DAW delay/reverb ms chart.",
   keywords: [
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    siteName: "BPM Calculator by deVee",
+    siteName: "BPM Calculator",
     title: "BPM Calculator — Song Tempo Finder, Tap Tempo & Delay Chart",
     description:
       "Free browser-based BPM detector with Tap Tempo, live metronome verification, and synced DAW delay/reverb millisecond times.",
