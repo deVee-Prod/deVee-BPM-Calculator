@@ -21,9 +21,9 @@ const SITE_URL = "https://bpm-calculator.devee-music.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "BPM Calculator — Free Online Song BPM Finder, Tap Tempo & Delay Chart | deVee",
+  title: "BPM Calculator — Online Song BPM Finder & Tap Tempo | deVee",
   description:
-    "Detect the exact BPM of any MP3 or WAV track instantly in your browser. Includes Tap Tempo, live metronome click, half/double-time toggle, and DAW delay/reverb millisecond chart.",
+    "Find the exact BPM of any MP3 or WAV song online for free. Includes Tap Tempo, live metronome click, half/double-time toggle, and DAW delay/reverb ms chart.",
   keywords: [
     "bpm calculator",
     "song bpm finder",
@@ -72,38 +72,68 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://bpm-calculator.devee-music.com/#website",
+      "name": "deVee Music",
+      "alternateName": "BPM Calculator by deVee",
+      "url": "https://bpm-calculator.devee-music.com/"
+    },
+    {
       "@type": "SoftwareApplication",
-      name: "BPM Calculator",
-      url: SITE_URL,
-      applicationCategory: "MultimediaApplication",
-      operatingSystem: "Any (Web Browser)",
-      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-      description:
-        "Free browser-based audio BPM detector, Tap Tempo counter, metronome click, and producer delay/reverb millisecond calculator.",
-      creator: { "@type": "Organization", name: "deVee Studio", url: "https://www.devee-music.com" },
+      "@id": "https://bpm-calculator.devee-music.com/#app",
+      "name": "BPM Calculator",
+      "url": "https://bpm-calculator.devee-music.com/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "browserRequirements": "Requires modern HTML5 browser",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Find the exact BPM of any MP3 or WAV song online for free. Includes Tap Tempo, live metronome click, half/double-time toggle, and DAW delay/reverb ms chart.",
+      "featureList": [
+        "Automatic audio tempo detection for MP3, WAV, M4A, and FLAC files",
+        "Built-in Tap Tempo counter and live audible metronome click",
+        "One-click half-time (/2) and double-time (x2) BPM toggle",
+        "Synced DAW delay and reverb millisecond chart (1/2, 1/4, 1/8, 1/16, dotted, triplet)",
+        "100% private in-browser analysis with zero server uploads"
+      ],
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "deVee Music",
+        "url": "https://www.devee-music.com/"
+      },
+      "creator": {
+        "@type": "Organization",
+        "name": "deVee Studio",
+        "url": "https://www.devee-music.com"
+      }
     },
     {
       "@type": "FAQPage",
-      mainEntity: [
+      "@id": "https://bpm-calculator.devee-music.com/#faq",
+      "mainEntity": [
         {
           "@type": "Question",
-          name: "How do I find the exact BPM of an audio file?",
-          acceptedAnswer: {
+          "name": "How do I find the exact BPM of an audio file?",
+          "acceptedAnswer": {
             "@type": "Answer",
-            text: "Drop any MP3, WAV, M4A, or FLAC into BPM Calculator and it analyzes the tempo locally in your browser within seconds, with half-time and double-time toggles.",
-          },
+            "text": "Drop any MP3, WAV, M4A, or FLAC into BPM Calculator to detect its exact tempo locally in your browser within seconds, complete with half-time and double-time toggles."
+          }
         },
         {
           "@type": "Question",
-          name: "How are DAW delay and reverb millisecond times calculated?",
-          acceptedAnswer: {
+          "name": "How are DAW delay and reverb millisecond times calculated?",
+          "acceptedAnswer": {
             "@type": "Answer",
-            text: "A quarter note equals 60,000 divided by the BPM in milliseconds. BPM Calculator automatically generates 1/2, 1/4, 1/8, 1/16, dotted, and triplet delay values you can copy in one click.",
-          },
-        },
-      ],
-    },
-  ],
+            "text": "A quarter note equals 60,000 divided by the BPM in milliseconds. BPM Calculator automatically generates synced 1/2, 1/4, 1/8, 1/16, dotted, and triplet delay times you can copy in one click."
+          }
+        }
+      ]
+    }
+  ]
 };
 
 export default function RootLayout({
